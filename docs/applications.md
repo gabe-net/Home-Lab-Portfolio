@@ -1,0 +1,83 @@
+# Applications in My Home Lab
+
+These are the services I currently run or maintain in my home lab. I use them to learn about application hosting, container management, storage, identity, remote access, and ongoing maintenance.
+
+![TrueNAS Apps](../images/TruenasApps.png)
+
+## Application inventory
+
+| Application | What I use it for | Status |
+|---|---|---|
+| Jellyfin | Organizing and streaming my personal media library | In use |
+| Immich | Self-hosted photo and video library for my family | In use; remote access enabled |
+| Authentik | Identity provider and authentication integrations | In use |
+| Nginx Proxy Manager | Reverse proxy and TLS certificate management | In use |
+| Dockge | Managing Docker Compose stacks | In use |
+| AMP | Managing my game server instances | In use |
+| OpenGym | Self-hosted workout and exercise application | In use |
+| PostgreSQL | Practicing relational database concepts and SQL | Separate learning environment |
+
+## TrueNAS
+
+TrueNAS SCALE is the foundation of my storage and application environment. I use it to organize data with ZFS, host applications, and manage storage for services such as Immich and Jellyfin.
+
+## Jellyfin
+
+![Jellyfin](../images/Jellyfin.png)
+
+I use Jellyfin to organize and stream my movie and television libraries. My media area contains the `movies`, `tv shows`, and `data` folders. Jellyfin uses the movie and television folders as its libraries.
+
+I regularly explore Jellyfin's plugin ecosystem and interface options. Testing plugins and adjusting the experience helps me understand how a self-hosted media platform can be maintained and tailored.
+
+## Immich
+
+Immich is my self-hosted photo and video platform. I make it available remotely so family members can access the shared photo experience when they are away from home.
+
+The service is hosted on my TrueNAS system and uses my reverse-proxy and DNS setup for remote access. I am continuing to improve the authentication and security design while keeping the family experience straightforward.
+
+See [Immich Remote Access and Security](immich-remote-access.md) for more about the design and my current work.
+
+## Authentik
+
+I run Authentik as an identity provider for authentication integrations. It is part of my effort to centralize identity-related services instead of configuring every application in isolation.
+
+I am working through application integrations and testing their sign-in behavior. I do not treat an integration as complete until the full sign-in flow works as expected.
+
+## Nginx Proxy Manager
+
+I use Nginx Proxy Manager as the reverse proxy for selected applications, including Jellyfin and Immich. It also manages TLS certificates for the hostnames I use.
+
+I keep proxy-host entries, origin addresses, forwarding rules, access lists, and gateway configuration out of this repository so the public documentation does not expose live access paths.
+
+## Dockge
+
+![Dockge](../images/Dockge.png)
+
+Dockge is where I manage my Docker Compose stacks. I use it for services that I deploy and maintain outside the standard TrueNAS application interface, including my game-server environment.
+
+## AMP and game servers
+
+I use AMP to manage game server instances. My AMP deployment runs through a custom Docker Compose setup managed with Dockge, rather than as a standard TrueNAS application. The deployment is based on [AMP-dockerized by MitchTalmadge](https://github.com/MitchTalmadge/AMP-dockerized).
+
+| Game server | Setup | Current state |
+|---|---|---|
+| Minecraft Family Server | Vanilla; remote connectivity through a playit.gg tunnel | Online |
+| Vintage Story (VintageServer) | Vanilla; remote connectivity through PortWarp | Online |
+
+I manage the playit agent through Dockge as a Compose service. The Vintage Story server currently runs vanilla; I may experiment with mods later. I do not publish tunnel identifiers, server ports, credentials, connection addresses, or public endpoints.
+
+## OpenGym
+
+![OpenGym](../images/OpenGym.png)
+
+OpenGym is an open-source workout application that I host on TrueNAS. I can access it from my phone while connected to my home network through my VPN. It includes workout guides, scheduling, and recommendations based on the workout days I set.
+
+I chose to self-host it because it gives me a straightforward way to organize workouts without relying on a paid fitness subscription.
+
+## PostgreSQL learning environment
+
+I maintain a separate PostgreSQL instance for learning relational database design and practicing SQL. I use it to work on queries and database concepts; it is not a shared backend for the other applications in my lab.
+
+## What I learn from running these services
+
+Maintaining these applications gives me practical experience with container deployments, persistent storage, service dependencies, DNS, reverse proxies, TLS, authentication, updates, and troubleshooting. I document the architecture here while keeping live configuration and sensitive access details private.
