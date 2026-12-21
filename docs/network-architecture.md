@@ -23,13 +23,13 @@ I use VLANs to separate device groups by purpose. The identifiers and general ro
 
 ![VLANs](../images/VLANs.png)
 
-| Network role | VLAN ID | Purpose |
-|---|---:|---|
-| Default | 1 | Main network and general devices |
-| Guest | 51 | Guest devices and visitors |
-| IoT | 52 | Smart-home and IoT equipment |
-| Trusted Devices | 53 | My trusted personal devices |
-| Servers | 60 | Hosts and services supporting my home lab |
+| VLAN ID | Purpose |
+|---:|---|
+| 1 | Main network and general devices |
+| 51 | Guest devices and visitors |
+| 52 | Smart-home and IoT equipment |
+| 53 | My trusted personal devices |
+| 60 | Hosts and services supporting my home lab |
 
 ## DNS design
 
