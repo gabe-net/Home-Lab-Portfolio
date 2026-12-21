@@ -20,6 +20,8 @@ My main pool, `Vault`, uses a three-drive RAIDZ1 vdev. Each drive was reported a
 
 I use datasets to organize application data, media, installation files, and other storage. See the [Dataset Inventory](datasets.md) and [Storage Layout](storage-layout.md) pages for more detail.
 
+![ZFSHealth](../images/ZFSstorage.png)
+
 ## Applications
 
 I use TrueNAS as the host for several of my self-hosted applications, including Immich, Jellyfin, Nginx Proxy Manager, Dockge, OpenGym, and supporting services. I also run some services through Docker Compose deployments managed with Dockge.
