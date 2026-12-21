@@ -43,7 +43,7 @@ PostgreSQL is a standalone learning environment, not the shared database backend
 │   └── truenas-overview.md
 └── images/
     ├── Dockge.png
-    ├── Homelab Rack.png
+    ├── Homelab.jpeg
     ├── Jellyfin.png
     ├── OpenGym.png
     └── TruenasApps.png
