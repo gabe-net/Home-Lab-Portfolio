@@ -8,6 +8,7 @@ These are the services I currently run or maintain in my home lab. I use them to
 
 | Application | What I use it for | Status |
 |---|---|---|
+| Homarr | Organizing my apps into one interface allowing monitoring and quick access to those apps | In use |
 | Jellyfin | Organizing and streaming my personal media library | In use |
 | Immich | Self-hosted photo and video library for my family | In use; remote access enabled |
 | Authentik | Identity provider and authentication integrations | In use |
@@ -41,7 +42,7 @@ See [Immich Remote Access and Security](immich-remote-access.md) for more about 
 
 I run Authentik as an identity provider for authentication integrations. It is part of my effort to centralize identity-related services instead of configuring every application in isolation.
 
-I am working through application integrations and testing their sign-in behavior. I do not treat an integration as complete until the full sign-in flow works as expected.
+I am working through application integrations and testing their sign-in behavior. At the current moment I have disabled Authentik due to a bug causing sign in problems with Immich. I do not treat an integration as complete until the full sign-in flow works as expected.
 
 ## Nginx Proxy Manager
 
