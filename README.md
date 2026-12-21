@@ -2,7 +2,7 @@
 
 I built this home lab to get hands-on experience with networking, storage, Linux and Windows services, self-hosting, identity, and security. I learn by deploying real services, troubleshooting problems, improving the design, and documenting what I have built.
 
-This repository is a public-facing overview of my environment and the work I have done. It explains the architecture and tools without publishing live network addressing, firewall rules, credentials, or administrative access paths.
+This repository is an overview of my homelab environment and the work I have done. It explains the architecture and tools without publishing live network addressing, firewall rules, credentials, or administrative access paths to not expose any unknown weak points in my system.
 
 ## What I have built
 
