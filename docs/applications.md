@@ -11,7 +11,7 @@ These are the services I currently run or maintain in my home lab. I use them to
 | Homarr | Organizing my apps into one interface allowing monitoring and quick access to those apps | In use |
 | Jellyfin | Organizing and streaming my personal media library | In use |
 | Immich | Self-hosted photo and video library for my family | In use; remote access enabled |
-| Authentik | Identity provider and authentication integrations | In use |
+| Authentik | Identity provider and authentication integrations | Disabled |
 | Nginx Proxy Manager | Reverse proxy and TLS certificate management | In use |
 | Dockge | Managing Docker Compose stacks | In use |
 | AMP | Managing my game server instances | In use |
