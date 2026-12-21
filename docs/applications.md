@@ -24,7 +24,7 @@ TrueNAS SCALE is the foundation of my storage and application environment. I use
 
 ## Homarr
 
-I use Hommarr to organize and monitor my apps on a single interface that doesn't require me to remember some of their IP's and port numbers. It also has non app related features such as a calendar, domain monitoring and many more options I can tweak or add.
+I use Homarr to organize and monitor the status of my apps on a single interface that doesn't require me to remember all of their IP's and port numbers. It also has non app related features such as a calendar, weather domain monitoring and many more options I can tweak or add.
 
 ## Jellyfin
 
