@@ -12,7 +12,7 @@ My TrueNAS system uses ZFS to organize application data, media, and other files.
 | Reported size per drive | 1.82 TiB |
 | Pool health at inventory | ONLINE, with no read, write, or checksum errors reported |
 
-![ZFSHealth](../images/ZFSstorage.png)
+
 
 
 The system also has a separate SSD for the operating system and application-related use. RAIDZ1 provides single-drive parity, allowing the vdev to tolerate one drive failure. It is not a replacement for an independent backup.
