@@ -30,13 +30,13 @@ I use Homarr to organize and monitor the status of my apps on a single interface
 
 ![Jellyfin](../images/Jellyfin.png)
 
-I use Jellyfin to organize and stream my movie and television libraries. My media area contains the `movies`, `tv shows`, and `data` folders. Jellyfin uses the movie and television folders as its libraries.
+I use Jellyfin to organize and stream my movie and television libraries. My media folder contains the `movies`, `tv shows`, and `data` folders. Jellyfin uses the movie and television folders as its libraries.
 
-I regularly explore Jellyfin's plugin ecosystem and interface options. Testing plugins and adjusting the experience helps me understand how a self-hosted media platform can be maintained and tailored.
+I regularly explore Jellyfin's plugin ecosystem and interface options. Testing plugins and adjusting the experience helps me understand how a self-hosted media platform can be maintained and tailored to fit my needs.
 
 ## Immich
 
-Immich is my self-hosted photo and video platform. I make it available remotely so family members can access the shared photo experience when they are away from home.
+Immich is my self-hosted photo and video platform. I make it available remotely so family members can access the shared photo experience when they are away from my local network.
 
 The service is hosted on my TrueNAS system and uses my reverse-proxy and DNS setup for remote access. I am continuing to improve the authentication and security design while keeping the family experience straightforward.
 
@@ -50,9 +50,9 @@ I am working through application integrations and testing their sign-in behavior
 
 ## Nginx Proxy Manager
 
-I use Nginx Proxy Manager as the reverse proxy for selected applications, including Jellyfin and Immich. It also manages TLS certificates for the hostnames I use.
+I use Nginx Proxy Manager as the reverse proxy for selected applications, including Jellyfin and Immich. It also manages my TLS certificates for the hostnames I use.
 
-I keep proxy-host entries, origin addresses, forwarding rules, access lists, and gateway configuration out of this repository so the public documentation does not expose live access paths.
+
 
 ## Dockge
 
@@ -69,7 +69,7 @@ I use AMP to manage game server instances. My AMP deployment runs through a cust
 | Minecraft Family Server | Vanilla; remote connectivity through a playit.gg tunnel | Online |
 | Vintage Story (VintageServer) | Vanilla; remote connectivity through PortWarp | Online |
 
-I manage the playit agent through Dockge as a Compose service. The Vintage Story server currently runs vanilla; I may experiment with mods later. I do not publish tunnel identifiers, server ports, credentials, connection addresses, or public endpoints.
+I manage the play.it agent through Dockge as a Compose service. The Vintage Story server currently runs vanilla; I have been experimenting with mods which help create slightly elevated resource use which has shown any problems so far.
 
 ## OpenGym
 
@@ -85,4 +85,4 @@ I maintain a separate PostgreSQL instance for learning relational database desig
 
 ## What I learn from running these services
 
-Maintaining these applications gives me practical experience with container deployments, persistent storage, service dependencies, DNS, reverse proxies, TLS, authentication, updates, and troubleshooting. I document the architecture here while keeping live configuration and sensitive access details private.
+Maintaining these applications gives me practical experience with container deployments, persistent storage, service dependencies, DNS, reverse proxies, TLS, authentication, updates, and troubleshooting. I document the architecture here while keeping live configuration and sensitive access details private. I have also learned the basics of docker containers by using Dockge as well as TrueNAS's built in docker which has shown me differences but all around similar experiences just with more customizability with Dockge. This difference is most likely due to Dockge being a dedicated docker program unlike TrueNAS which is NAS software.
