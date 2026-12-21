@@ -25,13 +25,11 @@ I use public and internal DNS for different purposes.
 | Public DNS provider | Resolves the Immich service name for remote family access |
 | UniFi Gateway DNS | Provides internal name resolution for devices at home |
 
-The public documentation does not include actual DNS records, resolver addresses, internal hostnames, or public service URLs.
-
 ## Authentication and security work
 
 Remote access is useful for my family, but it also means I need to pay attention to the security of the application and the path leading to it. I am working on strengthening the sign-in experience and reducing unnecessary exposure without making the service difficult for family members to use.
 
-Authentik is deployed in my environment and is part of the identity architecture I am developing. I am treating the Immich authentication integration as work in progress until I have validated the complete sign-in flow. I do not describe multi-factor authentication or external identity enforcement as protecting Immich unless that behavior has been tested end to end.
+Authentik is deployed in my environment and is part of the identity architecture I am developing. I am treating the Immich authentication integration as work in progress until I have validated the complete sign-in flow. I do not describe multi-factor authentication or external identity enforcement as protecting Immich unless that behavior has been tested end to end. As of this current moment Authentik is offline as described in the applications doc.
 
 My ongoing security work includes:
 - Keeping Immich, the reverse proxy, and related services updated.
@@ -45,10 +43,6 @@ My ongoing security work includes:
 
 Immich stores important family photos and videos, so protecting the data matters as much as securing remote access. I use ZFS snapshots as one recovery mechanism. Snapshots on the same storage pool are not an independent backup, so I treat separate backup copies and restore testing as important work beyond snapshot scheduling.
 
-## What I keep private
-
-This repository does not publish exact URLs, DNS records, IP addresses, gateway rules, proxy-host entries, access lists, firewall policies, management paths, OAuth secrets, tokens, signing keys, or recovery codes. The goal is to explain the architecture and the engineering decisions without exposing the live security perimeter.
-
 ## Current state
 
 | Area | State |
@@ -58,9 +52,9 @@ This repository does not publish exact URLs, DNS records, IP addresses, gateway 
 | UniFi Gateway internal DNS | In use |
 | Public DNS for remote service access | In use |
 | Nginx Proxy Manager reverse proxy | In use |
-| Authentik identity service | In use |
+| Authentik identity service | Disabled |
 | Immich sign-in integration with Authentik | Being configured and tested |
 | Additional restrictions on remote access | Under evaluation |
 | Independent backup and restore process | Ongoing work |
 
-My aim is to keep remote access convenient for my family while improving authentication, limiting exposure, and making sure important data can be recovered.
+My aim is to keep remote access convenient for my family while improving authentication, limiting exposure, and making sure important data can be recovered. I'm am working on possible other apps to help monitor and log activity that involves Authentik and Nginx.
