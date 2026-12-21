@@ -21,7 +21,7 @@ This page documents the design at a high level. I do not publish live IP address
 
 I use VLANs to separate device groups by purpose. The identifiers and general roles are suitable for this overview; I keep the associated addressing and policy configuration private.
 
-![VLANs](../images/VLANIDS.png)
+![VLANs](../images/VLAN IDS.png)
 
 | Network role | VLAN ID | Purpose |
 |---|---:|---|
