@@ -22,6 +22,10 @@ These are the services I currently run or maintain in my home lab. I use them to
 
 TrueNAS SCALE is the foundation of my storage and application environment. I use it to organize data with ZFS, host applications, and manage storage for services such as Immich and Jellyfin.
 
+## Homarr
+
+I use Hommarr to organize and monitor my apps on a single interface that doesn't require me to remember some of their IP's and port numbers. It also has non app related features such as a calendar, domain monitoring and many more options I can tweak or add.
+
 ## Jellyfin
 
 ![Jellyfin](../images/Jellyfin.png)
