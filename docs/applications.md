@@ -2,7 +2,7 @@
 
 These are the services I currently run or maintain in my home lab. I use them to learn about application hosting, container management, storage, identity, remote access, and ongoing maintenance.
 
-![TrueNAS Apps](../images/TruenasApps.png)
+![TrueNAS Apps](../images/APPS.png)
 
 ## Application inventory
 
