@@ -18,6 +18,7 @@ This repository is an overview of my homelab environment and the work I have don
 | Platform / service | How I use it |
 |---|---|
 | TrueNAS SCALE | Main storage platform and application host |
+| Homarr | App dashboard |
 | Jellyfin | Organizes and streams my media library |
 | Immich | Hosts my family photo and video library |
 | Authentik | Provides identity and authentication services |
