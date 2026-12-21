@@ -6,6 +6,7 @@ This page describes the main ZFS dataset organization on my TrueNAS system. The 
 
 ```text
 Vault
+├── dockge
 ├── immich
 ├── ISO
 ├── jellyfin
@@ -14,6 +15,7 @@ Vault
 ├── opengym
 ├── portwarp
 ├── postgres
+├── Homarr
 ├── PterodactylPanel
 ├── VMs
 └── WindowShare
@@ -33,6 +35,7 @@ The password-management service also has dedicated storage. I intentionally leav
 | `Vault/opengym` | OpenGym application data |
 | `Vault/portwarp` | Data for the PortWarp service used with my Vintage Story server |
 | `Vault/postgres` | PostgreSQL learning-environment data |
+| `Vault/Dockge` | Dockge is my docker program that runs AMP, PortWarp and Playit.gg
 | `Vault/PterodactylPanel` | Data from my previous Pterodactyl game-server setup; no longer active |
 | `Vault/VMs` | Storage area for virtual-machine files |
 | `Vault/WindowShare` | Files made available through my Windows file share |
@@ -66,5 +69,3 @@ I separate application data from the media library and other general storage. Th
 My snapshot tasks include daily and weekly snapshots for Immich, the media library, and AMP. Nginx Proxy Manager, Dockge, Jellyfin, virtual-machine storage, and the ISO library have weekly snapshot tasks.
 
 Snapshots on the same pool are useful for recovering from some accidental changes, but they are not an independent backup. They do not protect against loss of the pool or the system itself. I treat independent backup and restore planning as a separate part of protecting important data.
-
-I keep private mount paths, ACL exports, application environment files, authentication data, database contents, and password-management data out of this repository.
