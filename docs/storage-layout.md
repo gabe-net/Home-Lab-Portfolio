@@ -33,7 +33,7 @@ Jellyfin uses the `movies` and `tv shows` folders for its movie and television l
 
 These recurring snapshot tasks were configured in TrueNAS when I documented the system:
 
-![Snapshots](../images/Snapshots.png)Snapshots.png
+![Snapshots](../images/Snapshots.png)
 
 | Dataset / workload | Daily snapshots | Weekly snapshots |
 |---|---|---|
