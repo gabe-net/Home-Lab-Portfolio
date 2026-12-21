@@ -1,0 +1,9 @@
+# Troubleshooting Story
+
+I have had a few mistake and lesson's learned through my two years of Homelabing.
+
+A lesson I have learned are:
+
+Document what you do to your network or apps. Over the past two years I have gone months at a time without touching a setting on my Homelab or network. I would change a setting or forget where a setting is then spends way too much time figuring out when something would fail what I changed or where it is. It became painfully obvious that I need to document change as well as overall structure when I implement a new software or hardware.
+
+Don't dive into one piece of software that gives you a bunch of options when there is one that will teach you the basics and be simpler. This happened with my Pterodactyl server hosting app. I tried using Pterodactyl for hosting minecraft game servers but it ended leading me down hours of troubleshooting and watching youtube videos that never helped me solve my problem. I took a couple month break due to alot of other life events happing and came back to a broken Pterodactyl. I decided I would try something else later on that week saw a video about AMP. I looked at its software and found a docker version of it and it had a lot simpler interface as well as simpler networking solution. Looking back I might have just has firewall problems between my Ubiquiti Firewall and misconfiguration with Pterodactyl. I may in the future try to return to Pterodactyl but at the current state I like my AMP app and it runs both my Vintage Story and Minecraft Server well so why change if it works.
