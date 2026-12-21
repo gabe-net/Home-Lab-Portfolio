@@ -14,8 +14,6 @@ The remote-access path uses several components:
 - **UniFi Gateway DNS** handles internal name resolution for devices on my home network.
 - **Authentik** is part of my identity and authentication work.
 
-I keep actual hostnames, DNS records, IP addresses, origin destinations, proxy rules, gateway policies, and credentials private.
-
 ## How DNS fits into the design
 
 I use public and internal DNS for different purposes.
