@@ -19,7 +19,7 @@ This page documents the design at a high level. I do not publish live IP address
 
 ## VLAN segmentation
 
-I use VLANs to separate device groups by purpose. The identifiers and general roles are suitable for this overview; I keep the associated addressing and policy configuration private.
+I use VLANs to separate device groups by purpose. The identifiers and general roles are suitable for this overview; I keep the associated addressing and policy configuration private. Currently VLAN 54 is not in use it was temporarly made.
 
 ![VLANs](../images/VLANs.png)
 
