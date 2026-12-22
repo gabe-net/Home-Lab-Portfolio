@@ -2,7 +2,7 @@
 
 ## Why I run Immich
 
-I run Immich on my TrueNAS system as a self-hosted photo and video library for my family. Remote access is enabled so family members can use it when they are away from home. This project has given me practical experience with DNS, reverse proxies, TLS certificates, application authentication, and the trade-offs involved in exposing a self-hosted service to the internet.
+I run Immich on my TrueNAS system as a self-hosted photo and video library for my family. Remote access is enabled so family members can use it when they are away from home. For the time being I have moved Immich behind my VPN as Authentik is not set up right. This project has given me practical experience with DNS, reverse proxies, TLS certificates, application authentication, and the trade-offs involved in exposing a self-hosted service to the internet.
 
 ## Current architecture
 
