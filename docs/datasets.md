@@ -60,7 +60,7 @@ These values were recorded from the TrueNAS interface during my inventory. They 
 | VMs | 304.69 GiB |
 | WindowShare | 12.21 GiB |
 
-The interface showed approximately 1.86 TiB of pool usage out of a total capacity of 3.6 Tib at the time of the inventory. Usage changes as I add, remove, and update data.
+The interface showed approximately 1.86 TiB of pool usage out of a total capacity of 3.51 Tib at the time of the inventory. Usage changes as I add, remove, and update data.
 
 ## Data organization and protection
 
