@@ -10,6 +10,7 @@ My TrueNAS system uses ZFS to organize application data, media, and other files.
 | Data vdev layout | RAIDZ1 |
 | Drives in the RAIDZ1 vdev | 3 HDDs |
 | Reported size per drive | 1.82 TiB |
+| Total Pool Size | 3.51 Tib |
 | Pool health at inventory | ONLINE, with no read, write, or checksum errors reported |
 
 
